@@ -1,3 +1,3 @@
 HowTo
 
-[GitHub](GitHub.md)
+[GitHub](https://github.com/rbuhler/wiki/GitHub.md)
