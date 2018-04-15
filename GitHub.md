@@ -1,6 +1,4 @@
-# GITHUB
-
-##  REFERENCES
+#  REFERENCES
 * [GUIDES](https://git-scm.com/docs)
 ````
 Quick reference guides
@@ -15,8 +13,8 @@ $ git reset --hard origin/master
 $ git fetch origin master
 ````
 
-## SCENARIOS
-### MOVE CHANGES FROM dev TO master
+# SCENARIOS
+## MOVE CHANGES FROM dev TO master
 ```
 git checkout master
 git checkout dev .
@@ -24,7 +22,7 @@ git status
 git add .
 git commit -m "commit"
 ```
-###  RESET master TO origin/master
+##  RESET master TO origin/master
 ```
 git fetch origin
 git reset --hard origin/master
@@ -45,7 +43,7 @@ git config --global --unset http.proxy
 git config --global --get http.proxy
 ````
 
-### TEMPLATE .gitconfig
+## TEMPLATE .gitconfig
 ```
 [http]
   sslVerify = false
