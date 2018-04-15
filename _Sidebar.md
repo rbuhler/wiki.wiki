@@ -1,3 +1,3 @@
 HowTo
 
-[GitHub](https://github.com/rbuhler/wiki/GitHub.md)
+[GitHub](https://github.com/rbuhler/wiki/blob/master/Docker.md)
