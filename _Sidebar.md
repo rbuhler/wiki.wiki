@@ -1,2 +1,3 @@
 HowTo
 
+[GitHub](GitHub.md)
